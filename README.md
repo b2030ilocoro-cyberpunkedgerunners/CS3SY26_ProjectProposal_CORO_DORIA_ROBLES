@@ -20,7 +20,7 @@ Advising fishermen to stay out of the water if conditions are hazardous helps pr
 - Expected outputs: Gives the information about the location. Gives a determined answer (SAFE/NOT SAFE) based on the provided information.
 
 ### Class Diagram:
-(<img width="330" height="722" alt="unnamed" src="https://github.com/user-attachments/assets/4a204447-dfaf-4452-b828-6122330e3a84" />)
+<img width="330" height="722" alt="unnamed" src="https://github.com/user-attachments/assets/4a204447-dfaf-4452-b828-6122330e3a84" />
 ### Goals:
 
 Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
