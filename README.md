@@ -1,3 +1,4 @@
+<img width="330" height="722" alt="unnamed" src="https://github.com/user-attachments/assets/4a204447-dfaf-4452-b828-6122330e3a84" />
 # CS3SY26_ProjectProposal by Aline Teresa Mendoza from CS Unit of PSHS
 
 ## Project Proposal Template:
@@ -20,7 +21,7 @@ Advising fishermen to stay out of the water if conditions are hazardous helps pr
 - Expected outputs: Gives the information about the location. Gives a determined answer (SAFE/NOT SAFE) based on the provided information.
 
 ### Class Diagram:
-![UML Diagram](<img width="330" height="722" alt="image" src="https://github.com/user-attachments/assets/8d765249-d1a1-4001-b1da-f31949bf99ee" />)
+![UML Diagram](<img width="330" height="722" alt="unnamed" src="https://github.com/user-attachments/assets/4a204447-dfaf-4452-b828-6122330e3a84" />)
 
 ### Goals:
 
