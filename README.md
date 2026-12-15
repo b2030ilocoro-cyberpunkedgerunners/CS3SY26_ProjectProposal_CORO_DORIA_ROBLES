@@ -20,7 +20,7 @@ Advising fishermen to stay out of the water if conditions are hazardous helps pr
 - Expected outputs: Gives the information about the location. Gives a determined answer (SAFE/NOT SAFE) based on the provided information.
 
 ### Class Diagram:
-![UML Diagram](UML%20Diagram%20Whiteboard%20in%20Bright%20Orange%20Pastel%20Yellow%20White%20Minimal%20Gradient%20Style.png)
+![UML Diagram](<img width="330" height="722" alt="image" src="https://github.com/user-attachments/assets/8d765249-d1a1-4001-b1da-f31949bf99ee" />)
 
 ### Goals:
 
