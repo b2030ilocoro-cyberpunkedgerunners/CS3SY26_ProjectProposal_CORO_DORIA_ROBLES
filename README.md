@@ -30,4 +30,24 @@ Describe the long term outcomes of your project followed by a couple of objectiv
 - Objective 2: with that information, identify whether the body of water is safe for humans or any other living organism
 - Objective 3: ensure the survival, as well as the reproduction, of the living organisms that need these bodies of water to survive or avoid extinction
 
+### Scenarios:
+
+- Possible Scenario 1:
+A fisherman wakes up one day and wants to go out fishing for his family. However, as they are preparing their boat, they have a strange feeling that something feels off.
+
+Wanting to know if they should still head out and fish, they checked No Man’s Tide in order to assess the quality of the water. 
+
+Due to this procedure, he finds out that the area he usually fishes at is showing signs of bad water quality and the system marks it as “not safe”. Because of this, he chooses to save money and go fishing in a different area.
+
+
+- Possible Scenario 2:
+A laboratory in Mindanao wants to conduct research on the water quality in a specific area.
+
+However, the DENR takes at average two weeks to send results to these GIDA areas from their own monitoring systems. So, they turn to No Man’s Tide in order to get the information they need to conduct research.
+
+This helps them save money by not needing to go on their own trip, while also providing them with constantly up to date statistics.
+
+
+
+
 [Click here for Rubrics and Sample projects](https://docs.google.com/document/d/1xKd1CqK6DcNWS2_oJPBNtY5n3I3Hqiw8FY3W295Iqfk/edit?usp=sharing)
